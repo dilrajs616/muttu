@@ -51,12 +51,12 @@ type LocalSpark = {
 const TEDDIES = [
   {
     emoji: "🧸",
-    message: "Princess unlocked: unlimited hugs pass 🎫",
+    message: "Teddy says: You are doing amazing, keep it up 🎫",
     glow: "from-pink-200 via-rose-100 to-amber-100",
   },
   {
     emoji: "🧸💤",
-    message: "Sleeping teddy says: nap with cuddly mode on 😴",
+    message: "Sleeping teddy says: May you have the best sleep every night 😴",
     glow: "from-violet-200 via-indigo-100 to-sky-100",
   },
   {
@@ -66,7 +66,7 @@ const TEDDIES = [
   },
   {
     emoji: "🧸❤️",
-    message: "Heart teddy says: you're magical ❤️",
+    message: "Heart teddy says: you're magical ✨",
     glow: "from-rose-300 via-pink-100 to-red-100",
   },
   {
@@ -76,7 +76,7 @@ const TEDDIES = [
   },
   {
     emoji: "🧸🎀",
-    message: "Ribbon teddy says: My tiny menace is too cute.",
+    message: "Ribbon teddy says: I am very very lucky to have you ⭐.",
     glow: "from-pink-300 via-fuchsia-100 to-violet-100",
   },
 ];
@@ -97,25 +97,24 @@ const CHAPTERS: Chapter[] = [
 ];
 
 const NICKNAMES = [
-  "Muttu",
-  "Angel",
-  "Princess",
-  "Thango 💛",
-  "Devi ji",
-  "Cupcake",
-  "Honeybun",
-  "Sunshine",
-  "Babycakes",
-  "Sweet Sugar",
-  "My Favourite Human",
-  "My Tiny Menace",
+  "My Muttu",
+  "My Angel",
   "My Queen",
+  "My Princess",
+  "My Lucky Charm",
+  "My Shakti",
+  "My Cupcake",
+  "My Honeybun",
+  "My Sunshine",
+  "My Babycakes",
+  "My Sweet Sugar",
+  "My Favourite Human Forever",
 ];
 
 const FACTS = [
   { text: "Irresistibly cute (can't stay without pampering her)", emoji: "🥰", stamp: "PAMPERED" },
   { text: "Professional blush inducer (makes me blush every time)", emoji: "😳", stamp: "BLUSH+" },
-  { text: "Certified chocolate lover (tulips are her favourite)", emoji: "🍫", stamp: "CHOCO" },
+  { text: "Certified chocolate lover (Kit-kat is her favourite)", emoji: "🍫", stamp: "CHOCO" },
   { text: "99% adorable", emoji: "✨", stamp: "99%" },
   { text: "1% extra adorable", emoji: "💫", stamp: "+1%" },
   { text: "Causes uncontrollable smiling", emoji: "😁", stamp: "SMILE" },
@@ -136,7 +135,7 @@ const QUIZ_QUESTIONS = [
   },
   {
     q: "Who is my favourite human forever?",
-    options: ["Muttu", "Sweet Little Babyyyy", "My Pahadi Baddie", "Every option is You"],
+    options: ["Muttu", "Sweet Little Babyyyy", "My Workout Baddie", "Every option is You"],
     reaction: "Full marks. Gold star. Endless hugs. 🌟",
   },
 ];
@@ -192,32 +191,398 @@ const GIFTS = [
 
 const LETTER_PAGES = [
   {
-    title: "How we began",
-    body: "It's been less than 2 months yet it feels like we have known each other for years ⏳💞. I'm soooo glad that we met and even more glad you're in my life 🌸🧸.",
+    title: "My Princess, We Made It Back ❤️",
+    body: `If someone asked me what the hardest time of my life was. I'd simply tell them what it felt like to wake up every day with you in my heart 💖 while life kept trying to pull us apart 💔.
+
+We have been through things that most couples never even imagine. Distance 🌏✈️. Silence 🤫. Misunderstandings 🤷‍♀️🤷‍♂️. Tears 😢. Endless overthinking 🤯. Days where we smiled together 😊 and nights where we cried separately 🌜😭.
+
+There was even a moment when we both thought that maybe this was where our story ended 🛑📖. We decided to let go 👐. We decided to stop talking 🤐. We tried convincing ourselves that walking away 🚶‍♂️🚶‍♀️ would somehow hurt less.
+
+But the funny thing about true love is that it refuses to disappear 🫶✨.
+
+No matter how much we tried to silence our hearts 🤍, they kept finding each other 😌🔗.
+
+Somehow...
+after everything... 
+here we are again 🌅.
+
+Not because everything suddenly became easy 🪄✅.
+
+But because losing each other was never what either of our hearts truly wanted 💞.
+
+And this time... 
+I don't want us to spend our days worrying about what might happen tomorrow 🌧️🤔.
+
+I want us to spend them believing in what we'll build together 🏡🌷🦋. ❤️`,
   },
+
   {
-    title: "What you mean",
-    body: "I feel incredibly lucky 🍀✨ to have you in my world. You are the purest 🫧 and most genuine person I have ever met. You have the cleanest and sweetest heart 💖🫀. You are honest 🕊️, you are kind 🧁, you are innocent 🍼, you are pure 🌸, you are perfect just the way you are 🦋.",
+    title: "You Never Needed To Fight Alone 🤍",
+    body: `There were so many days when I watched you carry the weight of the whole world on your tiny shoulders 🌏💫.
+
+Your exams. 📚✏️
+Your future. 🔮🌠
+Your career. 🧑‍⚕️💼
+Your family. 👪❤️
+Our future. 🤝💍
+Our relationship. 💑💕
+Every little uncertainty. 🌫️❓
+
+You tried to be strong for everyone 🦸‍♀️.
+
+Sometimes even for me 🙍‍♂️.
+
+But Princess... 👸
+you were never supposed to carry all of that alone 🤲.
+
+From today onwards... ⏳✨
+
+I want you to remember just one thing 📝:
+
+Leave it to me. 🤗
+
+Leave the worrying to me. 🤯➡️🙋‍♂️
+
+Leave the impossible calculations to me. 🧮🥸
+
+Leave the sleepless nights to me. 🌙😴
+
+Leave the overthinking to me. 🔄💭
+
+You have carried enough. 🧺⚖️
+
+It's my turn now. 🫱🫲
+
+Whenever you're scared... 😨
+
+Hold my hand. 🤝
+
+Whenever you think something is impossible... 🚫🤔
+
+Look at me. 👀🙂
+
+Whenever you think we're not going to make it... 🚧🙈
+
+Let me remind you why we started. 🛤️🩷
+
+Because I refuse to let your dreams die. 🌠🙏
+
+And I refuse to let our love lose. 🥇❤️‍🔥`,
   },
+
   {
-    title: "Heart hijack",
-    body: "It's like you have hijacked both my heart 💖🫰 and my mind 🧠💞! I think about you alllllll the time 💭🥰. Not complaining though – you can live there rent free 🏡❤️. You are INCREDIBLE 🌟💫. You're soooo effortlessly adorable 🥺💗!",
+    title: "The Girl I Fell In Love With 🌸",
+    body: `Do you even realize how incredible you are? 🤩✨
+
+You always focus on your flaws 😔 while I sit here wondering how someone can have such a beautiful heart. 💖
+
+You are honest. 🤝
+
+You are gentle. 🕊️
+
+You are kind. 🤗
+
+You care so deeply that sometimes it hurts you. 💞😢
+
+You love with your whole heart. ❤️‍🔥
+
+You forgive more than people deserve. 💌🤲
+
+You always want everyone around you to be okay even when you're falling apart yourself. 🤍🫂
+
+That's who you are. 🌟
+
+And that's exactly why I fell in love with you. 🥰
+
+Not because you're perfect. 🚫👑
+
+But because your heart is. ❤️
+
+You're still the same girl whose smile instantly makes my day better. 😊🌻
+
+You're still the same girl whose laugh can erase hours of stress. 😂🫧
+
+You're still the same girl whose "Are you okay?" 🫶 somehow heals me more than any medicine ever could. 💊✨
+
+You're still my Princess. 👸
+
+And I still look at you with the same eyes 👀 I did when I first realized...
+
+"Oh...
+
+I'm completely gone for this girl." 🥹❤️‍🔥`,
   },
+
   {
-    title: "Your magic",
-    body: "You always make me feel important and loved 👑🌈. I LOVE your laugh! It's sooooo contagious 🤭💞. Your eyes are mesmerizing 👀✨. Your aura is peaceful and calming 🕊️⛅ but also super energizing ⚡💃! You are my smile upgrade 😁✨, my calm place 🫶🏡.",
+    title: "I Know You're Scared Sometimes 🫂",
+    body: `I know there are days when fear quietly enters your mind. 😟🌫️
+
+"What if our parents don't agree?" 👨‍👩‍👧💬❓
+
+"What if life becomes difficult?" 🌧️⛰️🤔
+
+"What if things don't work out?" 💔🔚
+
+"What if..." 😶‍🌫️
+
+Princess... 👸💖
+
+Listen to me. 👂🙏
+
+There will always be 'what ifs.' ❓❔
+
+But there will also always be me. 🚶‍♂️🫶❤️
+
+I'm not scared of hard work. 💪🛠️
+
+I'm not scared of waiting. ⏳🕰️
+
+I'm not scared of difficult conversations. 🗣️🫂
+
+I'm not scared of earning respect. 🎓🤝
+
+I'm not scared of proving myself. 🏆🙋‍♂️
+
+Because every difficult thing has one beautiful reward waiting at the end. 🌈🎁✨
+
+You. 👸💕🌹
+
+So why would I ever give up? ❌🏳️
+
+Never. 🚫
+
+Not today. 📆❌
+
+Not tomorrow. 🗓️❌
+
+Not years from now. 🔮🕰️💖`,
   },
+
   {
-    title: "My promise",
-    body: "I want to see you win 🏆💖 and thrive. You deserve every good thing in the world 🥺🧸💖. Never think that you are bothering me, okay? You are never alone. Everything is okay and YOU are safe, my Muttu 🩷💖🧸!",
+    title: "This Is My Promise To You 💍",
+    body: `I'm making these promises to you from the deepest part of my heart. 🤲❤️
+
+I will become successful. 🏆✨
+
+I will become financially strong. 💸💪
+
+I will build a life where you never have to compromise your happiness. 🏡🌷😁
+
+I will convince your parents with respect, patience and my actions. 🙏👨‍👩‍👧🤝
+
+I won't ask for shortcuts. 🚫⏩
+
+I'll earn their trust. 🗝️🤍
+
+I'll earn their respect. 🫡🌟
+
+I'll earn the right to hold your hand in front of everyone. 🤝🌍👫
+
+I will protect your peace. 🕊️🛡️
+
+I will protect your smile. 😊🦷💖
+
+I will protect your dreams. 🌙🌠🛡️
+
+When you get tired... 😥💤
+
+I'll become your strength. 💪🦸‍♂️
+
+When you cry... 😢
+
+I'll become your shoulder. 🤗💞
+
+When you lose confidence... 😔
+
+I'll become your biggest believer. 🙋‍♂️🙏🌈
+
+When the whole world feels heavy... 🌏🪨
+
+Come hide in my arms. 🫂💞
+
+You don't have to be brave every single day. 🦸‍♀️❌
+
+You just have to remember... 💡
+
+I'm here. 🤍👋`,
+  },
+
+  {
+    title: "Let's Stop Living In Fear 🌈",
+    body: `We've wasted enough time worrying about tomorrow. ⏳😟
+
+Enough crying over things that haven't even happened. 😢🤧
+
+Enough imagining the worst. 😰🌧️
+
+Let's do something different now. 🔄💡
+
+Let's just focus on today. 🌞🤗
+
+Let's just focus on every little good thing we get to share. 🫂✨
+
+Let's be proud of how far we've come. 🏅💖
+
+Let's do our best, together. 👩‍❤️‍👨🙏
+
+Let's hold each other gently—through smiles, through tears, through every tiny struggle. 🤲💞
+
+Let's keep believing we can make our todays better, one day at a time. 🌻🕰️
+
+No more worrying about what hasn't happened. 🚫🤯
+  
+That's enough—for now, that's everything. 🌈✨`
+  },
+
+  {
+    title: "Thank You For Choosing Me 🌹",
+    body: `Out of billions of people... 🌍✨
+
+You chose me. 🫵❤️
+
+You trusted me with your heart. 💓🔐
+
+You loved me when I wasn't perfect. 🫶😔
+
+You stayed during storms. ⛈️🤝
+
+You came back when life tried separating us. 🛤️💞
+
+Thank you. 🙏
+
+Thank you for every smile. 😊💕
+
+Every good morning. ☀️🌸
+
+Every late-night conversation. 🌙📱
+
+Every tiny act of love. 🫰💗
+
+Every fight we survived. 🤜🤛🛡️
+
+Every misunderstanding we fixed. 🤷‍♂️🤷‍♀️🔧
+
+Every second chance. ♻️💝
+
+Every "I'm here." 👋🤍
+
+Every "Take care." 🤗🍲
+
+These tiny things became my favorite parts of life. 🧩❤️
+
+You made ordinary days feel extraordinary. 🌟🗓️`,
+  },
+
+  {
+    title: "Our Future Starts Today ✨",
+    body: `Princess... 👸💖
+
+I'm done letting fear decide our future. 🚫😨🔮
+
+From today... 🌅✨
+
+I choose hope. 🌈🤞
+
+I choose courage. 🦁💪
+
+I choose patience. ⏳🫶
+
+I choose hard work. 🛠️👷‍♂️
+
+I choose us. 👫💕🫂
+
+One day I'll look back at these difficult years and smile 😌🌦️ because they'll simply become the chapters that made our ending even more beautiful. 📖🏆💞
+
+We'll tell our children how many obstacles stood between us. 👶👧🧒💬🏔️
+
+We'll laugh about the distance. 😂🌏✈️
+
+We'll laugh about the overthinking. 😂🤯
+
+We'll laugh about how stubborn we both were. 😂🐏🐏
+
+Because those moments won't define us. 🚫🕰️
+
+The fact that we never stopped choosing each other will. 🔁❤️🙏
+
+And until that day comes... 🗓️⏳
+
+Whenever you're scared... 😟💭
+
+Remember this. ⚠️🧠
+
+You don't have to figure everything out. 🚫🧩
+
+You don't have to carry every burden. 🛑🧺
+
+You don't have to solve every problem. 🚫🧠❓
+
+Just keep holding my hand. ✋🤝
+
+I'll handle the rest. 🙋‍♂️🫂
+
+Because you are my Princess. 👸💓
+
+My Angel. 😇✨
+
+My Queen. 👑🩷
+
+My Superstar. 🌟🦋
+
+My safest place. 🏡🤗
+
+My biggest motivation. 💪🎯
+
+My favorite person. 😊💓
+
+My forever. ∞🥰
+
+And no matter how long the journey is... 🚶‍♂️🏞️🛣️
+
+No matter how many mountains stand in our way... ⛰️🧗‍♀️
+
+No matter how impossible the road looks... 🥀🪨🚧
+
+I promise you... 🤞❤️
+
+One day I'll stand in front of your parents with pride, not excuses. 👨‍👩‍👧‍👦🥇
+
+One day I'll build the life we've been dreaming about. 🛠️🏡🌸
+
+One day every tear you've cried because of us will be replaced by smiles. 😢➡️😊
+
+One day you'll look at me and say, 👁️👉👨‍❤️‍👨
+
+"It was worth waiting." ⏳❤️🕰️
+
+Until then... 🕺⏳
+
+Just believe in me a little longer. 🙏🧔‍♂️
+
+Believe in us a little longer. 🙏💑
+
+I'll spend every single day making sure that faith was never misplaced. 📅🫱💖
+
+I love you more than words will ever be able to explain. 💖📝
+
+Always have. ♾️🙏
+
+Always will. ♾️❤️
+
+Forever and ever. ∞🌹
+
+Your biggest supporter. 🧑‍🤝‍🧑🏆
+Your safest home. 🏡💞
+Your future husband. 👨‍⚕️💍
+Your Dadda. ❤️🫂`,
   },
 ];
 
 const WELCOME_STAMPS = [
-  { emoji: "🍫", label: "Chocolate approved" },
-  { emoji: "😳", label: "Blush ongoing" },
-  { emoji: "🏔️", label: "Shimla dramatic" },
-  { emoji: "🧸", label: "Teddy obsessed" },
+  { emoji: "🍫", label: "Kit-Kat approved" },
+  { emoji: "🪄", label: "Magic ongoing" },
+  { emoji: "🏔️", label: "Mountain Lover" },
+  { emoji: "🧸", label: "Fluffy obsessed" },
 ];
 
 const LOADING_LINES = [
@@ -330,7 +695,7 @@ export default function Home() {
   const popGameActive = popTimer > 0;
   const play = useCallback(() => {}, []);
   const secretWord = secretInput.trim().toLowerCase();
-  const chelloUnlocked = secretWord === "yellow";
+  const chelloUnlocked = secretWord === "samosa";
   const activeNickname = NICKNAMES[nicknameIdx % NICKNAMES.length];
 
   const spawnFireworks = useCallback((count = 24) => {
@@ -347,10 +712,10 @@ export default function Home() {
   }, []);
 
   const secretHint = useMemo(() => {
-    if (!secretWord) return "Hint: You showed me that dress on vc 💭";
+    if (!secretWord) return "Hint: It is my all time favourite video of yours 💭";
     if (chelloUnlocked) return "Passcode accepted. Secret door opened for cutie hacker ✨";
-    if (secretWord.includes("yel")) return "You are warm... almost there, Muttu 😌";
-    if (secretWord.startsWith("y")) return "Good start! The word is feeling shy 🙈";
+    if (secretWord.includes("sam")) return "You are warm... almost there, Muttu 😌";
+    if (secretWord.startsWith("s")) return "Good start! The word is feeling shy 🙈";
     return "Nope, that's not it. Try how sunshine looks like 🌸";
   }, [chelloUnlocked, secretWord]);
 
@@ -983,7 +1348,9 @@ export default function Home() {
                     <h3 className="mb-2 font-display text-2xl text-pink-700">
                       {LETTER_PAGES[letterPage].title}
                     </h3>
-                    <p className="leading-relaxed text-violet-800">{LETTER_PAGES[letterPage].body}</p>
+                    <p className="whitespace-pre-line leading-relaxed text-violet-800">
+                      {LETTER_PAGES[letterPage].body}
+                    </p>
                   </motion.div>
                 </AnimatePresence>
                 <div className="mt-5 flex flex-wrap items-center justify-between gap-2">
@@ -1535,7 +1902,7 @@ export default function Home() {
             <p className="text-violet-800">
               {secretUnlocked || chelloUnlocked
                 ? "Unlocked! You are officially the cutest hacker."
-                : "Hint: type the first color that comes to your mind."}
+                : "Hint: There was a very cute video of yours where a snapchat filter is applied to your face. What did you turn into?"}
             </p>
             <motion.div
               animate={
@@ -1564,7 +1931,7 @@ export default function Home() {
                   setSecretInput(event.target.value);
                   setSecretShake((v) => v + 1);
                 }}
-                placeholder="Try my favorite color 🌸"
+                placeholder="It was a food item 🌸"
                 className="w-full rounded-xl border border-violet-200 bg-white px-3 py-3 text-violet-800 outline-none focus:border-pink-300"
               />
               <AnimatePresence mode="wait">
@@ -1646,7 +2013,7 @@ export default function Home() {
               className="rounded-3xl bg-gradient-to-br from-white via-rose-50 to-violet-50 p-6 shadow-xl"
             >
               <p className="font-display text-3xl font-bold text-rose-700 sm:text-4xl">
-                If someone asked me which person makes me smile the most… I think you already know the answer 🙈💕           
+                Will you be my lucky charm forever? 🙈💕           
               </p>
               <div className="mt-5 flex flex-wrap justify-center gap-3">
                 {["YES", "ABSOLUTELY YES", "FOREVER YES"].map((answer, i) => (
